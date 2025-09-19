@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "/home/ise/xilinx_mux/muxtbw_isim_beh.exe" -prj "/home/ise/xilinx_mux/muxtbw_beh.prj" "work.muxtbw" 
